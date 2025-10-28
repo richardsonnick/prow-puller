@@ -1,0 +1,19 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# Downloaded Prow artifacts (directories named with run IDs)
+[0-9]*/
+
+# IDE / Editor specific
+.vscode/
+.idea/
+
+# macOS specific
+.DS_Store
